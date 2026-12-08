@@ -1,4 +1,4 @@
-# projects
+# Projects
 Welcome to my project portfolio developed during the Artificial Intelligence and Machine Learning Program at the University of Texas, Austin. This repository showcases end-to-end solutions to real-world problems using Python, machine learning, and deep learning techniques. Each project includes problem statements, methodology, and results.
 
 ## 💳 Personal Loan Campaign Classification  
