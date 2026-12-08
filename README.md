@@ -1,28 +1,33 @@
 # Projects
 Welcome to my project portfolio developed during the Artificial Intelligence and Machine Learning Program at the University of Texas, Austin. This repository showcases end-to-end solutions to real-world problems using Python, machine learning, and deep learning techniques. Each project includes problem statements, methodology, and results.
+## A/B Testing & Statistical Analysis
+**File:** ``  
+**Skills Used:**
+ - Python
+ - Pandas, SciPy,  statsmodels, Matplotlib
 
-## 💳 Personal Loan Campaign Classification  
+## Personal Loan Campaign Classification  
 **File:** `AIML_ML_Project_full_code_notebook (1).ipynb`  
 **Skills Used:**
 - Binary classification  
 - Logistic Regression, Decision Tree models  
 - Model evaluation (Accuracy, Precision, Recall, Confusion Matrix)
 
-## 🌱 Plant Seedling Classification  
+##  Plant Seedling Classification  
 **File:** `CV_Project_Full_Code_Notebook(1).ipynb`  
 **Skills Used:**
 - Convolutional Neural Networks (CNNs)  
 - Image augmentation and preprocessing  
 - TensorFlow/Keras pipeline construction
 
-## 🧠 Alzheimer Detection Model  
+## Alzheimer Detection Model  
 **File:** `FinalProject_Group012-SP23.ipynb`  
 **Skills Used:**
 - Image classification with Convolutional Neural Networks (CNNs)  
 - Medical imaging analysis  
 - Model training and evaluation (Accuracy, Loss metrics) 
 
-## 🏦 Bank Churn Prediction with Neural Networks  
+## Bank Churn Prediction with Neural Networks  
 **File:** `INN_Learner_Notebook_Full_code (1).ipynb`  
 **Skills Used:**
 - Deep learning with Keras and TensorFlow  
@@ -30,7 +35,7 @@ Welcome to my project portfolio developed during the Artificial Intelligence and
 - Neural network tuning and evaluation  
 - Hyperparameter tuning with GridSearchCV
 
-## 🍽️ FoodHub Order Prediction  
+## FoodHub Order Prediction  
 **File:** `Learner_Notebook_Full_Code (1).ipynb`  
 **Skills Used:**
 - Data preprocessing and wrangling  
@@ -38,7 +43,7 @@ Welcome to my project portfolio developed during the Artificial Intelligence and
 - Data visualization with Matplotlib and Seaborn  
 - Python programming (Pandas, NumPy)
 
-## 📰 Natural Language Processor of News Articles  
+## Natural Language Processor of News Articles  
 **File:** `NLP_Additional_Project_Learner_Notebook_FIXED.ipynb`  
 **Skills Used:**
 - Prompt engineering for LLMs (Flan-T5) for text classification
@@ -46,7 +51,7 @@ Welcome to my project portfolio developed during the Artificial Intelligence and
 - Evaluation metrics (Accuracy, Precision, Recall, F1-score)
 - Python programming (Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn)
 
-## 📈 Stock Market News Sentiment Analysis  
+## Stock Market News Sentiment Analysis  
 **File:** `NLP_Project_Full_Code_1 (2).ipynb`  
 **Skills Used:**
 - Sentiment classification  
@@ -54,7 +59,7 @@ Welcome to my project portfolio developed during the Artificial Intelligence and
 - Text summarization with NLP pipelines
 
 
-## 👨‍💼 Employee Promotion Prediction  
+## Employee Promotion Prediction  
 **File:** `Updated_FullCode_Additional_Project_AML.ipynb`  
 **Skills Used:**
 - Classification with XGBoost  
