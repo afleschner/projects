@@ -6,6 +6,15 @@ Welcome to my project portfolio developed during the Artificial Intelligence and
  - Python
  - Pandas, SciPy,  statsmodels, Matplotlib
 
+## Country Cluster
+**File:** `Session_8_Country_Clustering.ipynb`  
+**Skills Used:**
+- Pandas, NumPy, SciPy, Scikit-learn, Matplotlib
+- Excel
+- Hierarchical Clustering
+- K-means Clustering
+
+
 ## Personal Loan Campaign Classification  
 **File:** `AIML_ML_Project_full_code_notebook (1).ipynb`  
 **Skills Used:**
